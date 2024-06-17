@@ -25,10 +25,6 @@ Edit -> Channneinfo を選んで、
 
 ## 手順⑤ 左チャンネルがカットされたことを確認。
 このあと、右チャンネルの不要部分(物語のあとの単語を読み上げているところ)をカット
-![Uploading ⑤.png…]()
-
-
-
-
+![⑤](https://github.com/temochiz-lab/tuexp2024/assets/106083235/4600b55f-49a7-498c-94b1-532ba70b6ece)
 
 
