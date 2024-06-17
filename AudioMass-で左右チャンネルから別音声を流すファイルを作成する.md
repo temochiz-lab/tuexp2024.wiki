@@ -11,4 +11,4 @@ https://audiomass.co/
 モノラル音声になっているので、こいつをステレオにしたい。
 Edit -> Channneinfo を選んで、
 ![①](https://github.com/temochiz-lab/tuexp2024/assets/106083235/d7c071ff-9031-49d8-aa50-6d07381a5e49)
-<img src="[***](https://github.com/temochiz-lab/tuexp2024/assets/106083235/d7c071ff-9031-49d8-aa50-6d07381a5e49)" width="50%">
+<img src="https://github.com/temochiz-lab/tuexp2024/assets/106083235/d7c071ff-9031-49d8-aa50-6d07381a5e49)" width="50%">
